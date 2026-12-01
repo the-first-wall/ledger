@@ -1,14 +1,14 @@
 {
   "status": "no_transfers_in_window",
-  "from_block": 64053430,
-  "to_block": 64209346,
-  "target_block": 64209346,
-  "blocks_scanned": 155917,
+  "from_block": 64209347,
+  "to_block": 64447236,
+  "target_block": 64447236,
+  "blocks_scanned": 237890,
   "transfers_seen": 0,
   "candidates": [],
   "new_settlements": [],
   "errors": [],
-  "started_at": "2026-11-30T09:50:44Z",
-  "finished_at": "2026-11-30T09:54:09Z",
+  "started_at": "2026-11-30T23:03:42Z",
+  "finished_at": "2026-11-30T23:07:05Z",
   "state_root": "60c2dcdc2ad3e767d8c148d83a2b4179e3153e080a0c5da52f87b8a6ab400433"
 }
